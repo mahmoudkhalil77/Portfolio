@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahmoud Khalil | Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Mahmoud Khalil, a Computer Science and AI student at FCAI Cairo University, focused on backend development with C# and .NET."
+    />
+    <meta name="author" content="Mahmoud Khalil" />
+    <meta name="theme-color" content="#5277d8" />
+
+    <!-- Open Graph (link preview on LinkedIn / WhatsApp / etc.) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mahmoud Khalil | Software Engineer" />
+    <meta
+      property="og:description"
+      content="Computer Science and AI student at FCAI Cairo University. Backend (.NET) and web development."
+    />
+    <meta property="og:image" content="profile.jpeg" />
+    <meta name="twitter:card" content="summary" />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%235277d8'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EMK%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Apply saved theme before paint to avoid a flash -->
+    <script>
+      document.documentElement.classList.add("js");
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark =
+          window.matchMedia &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (saved === "dark" || (!saved && prefersDark)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <header>
+      <a href="#home" class="logo">Mahmoud Khalil</a>
+
+      <nav class="navigation" id="nav-menu" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">What I Do</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="icon-btn"
+          id="theme-toggle"
+          type="button"
+          aria-label="Switch to dark mode"
+        >
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="main" id="home">
+        <div class="profil-imag">
+          <img src="profile.jpeg" alt="Portrait of Mahmoud Khalil" />
+        </div>
+        <div>
+          <h1>
+            Hello, I'm Mahmoud Khalil<br />
+            <span>Software Engineer & AI Enthusiast</span>
+          </h1>
+          <p class="hero-text">
+            Backend-focused developer building software with C# and .NET,
+            currently pursuing Computer Science and AI at FCAI Cairo University.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn">View My Projects</a>
+            <!-- Put your CV file next to index.html and name it CV.pdf -->
+            <a href="CV.pdf" class="btn btn-outline" download>
+              <i class="fa-solid fa-download"></i> Download CV
+            </a>
+          </div>
+          <div class="social-icons">
+            <a
+              href="https://www.linkedin.com/in/mahmoud-khalil-a711853b0"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              title="LinkedIn"
+            >
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a
+              href="https://github.com/mahmoudkhalil77"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              title="GitHub"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a
+              href="mailto:mahmooodd850@gmail.com"
+              aria-label="Email"
+              title="Email"
+            >
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a
+              href="https://leetcode.com/u/Mahmoud-Khalil/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LeetCode"
+              title="LeetCode"
+            >
+              <i class="fa-solid fa-terminal"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <h2 class="title">About Me</h2>
+        <div class="about-container">
+          <div class="about-text">
+            <p>
+              I'm a Computer Science and Artificial Intelligence student at
+              <strong>FCAI – Cairo University</strong>, passionate about
+              building clean, scalable backend systems and modern web
+              applications.
+            </p>
+            <p>
+              With a solid foundation in
+              <strong>C#, .NET, C++, and OOP</strong>, I enjoy solving
+              algorithmic problems and turning ideas into reliable, user-focused
+              software solutions.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <h4>Education</h4>
+              <p>B.Sc. in CS & AI — Cairo University</p>
+            </div>
+
+            <div class="highlight-card">
+              <i class="fa-solid fa-award"></i>
+              <h4>Cumulative GPA</h4>
+              <p>3.59 / 4.00</p>
+            </div>
+
+            <div class="highlight-card">
+              <i class="fa-solid fa-code-branch"></i>
+              <h4>Core Focus</h4>
+              <p>Backend (.NET) & Web Development</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <h2 class="title">What I Do</h2>
+        <div class="services-container">
+          <div class="service-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Web Development</h3>
+            <p>
+              Building modern, responsive, and maintainable web applications
+              with clean code.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <i class="fa-solid fa-server"></i>
+            <h3>Backend Development</h3>
+            <p>
+              Developing scalable server-side logic, RESTful APIs, and
+              database-driven applications using C# and .NET.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Software Development</h3>
+            <p>
+              Applying strong problem-solving, OOP, and software design
+              practices to build reliable software solutions.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <h2 class="title">Projects</h2>
+        <div class="content">
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="photoshop.png"
+                alt="Screenshot of the Baby Photoshop project"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <p class="project-category">
+                Software Development • C++ &amp; OOP &amp; QT Framework
+              </p>
+              <strong class="project-title">
+                <span>Baby Photoshop</span>
+                <a
+                  href="https://github.com/mahmoudkhalil77/Baby-Photoshop-project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="more-details"
+                  >MORE DETAILS</a
+                >
+              </strong>
+              <span class="project-badge">Academic Project</span>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="vol.png"
+                alt="Screenshot of the Vole Machine Simulator project"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <p class="project-category">
+                Software Development • C++ &amp; OOP &amp; QT Framework
+              </p>
+              <strong class="project-title">
+                <span>Vole Machine Simulator</span>
+                <a
+                  href="https://github.com/mahmoudkhalil77/OOP-Project2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="more-details"
+                  >MORE DETAILS</a
+                >
+              </strong>
+              <span class="project-badge">Academic Project</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="certifications" id="certifications">
+        <h2 class="title">Certifications</h2>
+        <div class="cert-container">
+          <div class="cert-card">
+            <div class="cert-top">
+              <i class="fa-solid fa-certificate"></i>
+              <span class="cert-date">2026</span>
+            </div>
+            <h3>Algorithms & Problem Solving</h3>
+            <p class="cert-issuer">ProgrammingAdvices</p>
+            <a
+              href="https://programmingadvices.com/courses/1960017/certificate"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cert-link"
+            >
+              View Certificate
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-top">
+              <i class="fa-solid fa-certificate"></i>
+              <span class="cert-date">2026</span>
+            </div>
+            <h3>C# Programming & SQL</h3>
+            <p class="cert-issuer">ProgrammingAdvices</p>
+            <a
+              href="https://programmingadvices.com/courses/2012538/certificate?certificate_first_issued=true"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cert-link"
+            >
+              View Certificate
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-top">
+              <i class="fa-solid fa-certificate"></i>
+              <span class="cert-date">2026</span>
+            </div>
+            <h3>C++ Foundation & OOP</h3>
+            <p class="cert-issuer">CSkilled</p>
+            <a
+              href="OOP.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cert-link"
+            >
+              View Certificate
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills" id="skills">
+        <h2 class="title">Skills</h2>
+        <div class="skills-container">
+          <div class="skill-group">
+            <div class="skill-header">
+              <i class="fa-solid fa-code"></i>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-tags">
+              <span>C#</span>
+              <span>C++</span>
+              <span>Python</span>
+              <span>JavaScript</span>
+              <span>SQL</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-header">
+              <i class="fa-solid fa-laptop-code"></i>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-tags">
+              <span>React</span>
+              <span>Tailwind CSS</span>
+              <span>Responsive Design</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-header">
+              <i class="fa-solid fa-server"></i>
+              <h3>Backend & Tools</h3>
+            </div>
+            <div class="skill-tags">
+              <span>.NET</span>
+              <span>REST APIs</span>
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Docker</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-header">
+              <i class="fa-solid fa-brain"></i>
+              <h3>Fundamentals</h3>
+            </div>
+            <div class="skill-tags">
+              <span>OOP</span>
+              <span>Problem Solving</span>
+              <span>Data Structures</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <h2 class="title">Let's Work Together</h2>
+        <div class="services-container">
+          <a
+            class="service-card card-link"
+            href="mailto:mahmooodd850@gmail.com"
+          >
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email</h3>
+            <p>mahmooodd850@gmail.com</p>
+          </a>
+          <a
+            class="service-card card-link"
+            href="https://www.linkedin.com/in/mahmoud-khalil-a711853b0"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-brands fa-linkedin"></i>
+            <h3>LinkedIn</h3>
+            <p>Mahmoud Khalil</p>
+          </a>
+          <a
+            class="service-card card-link"
+            href="https://github.com/mahmoudkhalil77"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-brands fa-github"></i>
+            <h3>GitHub</h3>
+            <p>mahmoudkhalil77</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; <span id="year">2026</span> Mahmoud Khalil. All rights reserved.
+      </p>
+      <div class="footer-links">
+        <a
+          href="https://www.linkedin.com/in/mahmoud-khalil-a711853b0"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          ><i class="fa-brands fa-linkedin"></i
+        ></a>
+        <a
+          href="https://github.com/mahmoudkhalil77"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          ><i class="fa-brands fa-github"></i
+        ></a>
+        <a href="mailto:mahmooodd850@gmail.com" aria-label="Email"
+          ><i class="fa-solid fa-envelope"></i
+        ></a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
